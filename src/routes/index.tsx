@@ -81,7 +81,7 @@ function ApplicationPage() {
           <p className="hero-label fade-up">Application for</p>
           <h1 className="hero-name fade-up delay-1">{APPLICANT.name}</h1>
           <h2 className="hero-role fade-up delay-2">
-            Content Marketing Manager{' '}
+            Content Engineer, Developer Documentation{' '}
             <span className="accent">@ LiveKit</span>
           </h2>
           <p className="hero-pitch fade-up delay-3">{APPLICANT.pitch}</p>
