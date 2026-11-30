@@ -43,7 +43,7 @@ const WRITING_SAMPLES = [
     title: 'Build Functions',
     subtitle: "Netlify",
     description:
-      'Procedural content Kristen refactored for readability and maintainability using a new language switcher component, which Kristen worked with Engineering and Design to create.',
+      'Procedural content Kristen refactored for readability and maintainability using a new language-switcher component, which Kristen worked with Engineering and Design to create.',
     url: 'https://web.archive.org/web/20230227021218/https://docs.netlify.com/functions/build/?fn-language=ts',
   },
 ]
