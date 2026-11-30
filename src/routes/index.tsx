@@ -30,7 +30,7 @@ const WRITING_SAMPLES = [
     subtitle: 'Great Expectations',
     description:
       'Docs for a feature release where Kristen worked on UI copy to ensure chart names, labels, and definitions were accurate and clear.',
-    url: 'https://web.archive.org/web/20260604145105/https://docs.greatexpectations.io/docs/cloud/validations/run_validations/',
+    url: 'https://web.archive.org/web/20260604145105/https://docs.greatexpectations.io/docs/cloud/overview/data_health',
   },
   {
     title: 'Production launch checklist',
@@ -40,7 +40,7 @@ const WRITING_SAMPLES = [
     url: 'https://web.archive.org/web/20241105062828/https://docs.netlify.com/platform/launch-checklist/',
   },
   {
-    title: 'Build Functions',
+    title: 'Build functions',
     subtitle: "Netlify",
     description:
       'Procedural content Kristen refactored for readability and maintainability using a new language-switcher component, which Kristen worked with Engineering and Design to create.',
