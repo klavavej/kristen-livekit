@@ -7,7 +7,7 @@ const LIVEKIT_AGENT_ID = "CA_bSwvvRBc7Udo";
 const APPLICANT = {
   name: 'Kristen Lavavej',
   pitch:
-    "Multi-faceted technical communicator transitioning from documentation to marketing.",
+    "Technical writer with a passion for helping customers and colleagues.",
 }
 
 const WRITING_SAMPLES = [
@@ -16,21 +16,35 @@ const WRITING_SAMPLES = [
     subtitle: 'Great Expectations',
     description:
       'Conceptual content Kristen wrote for a feature release to help users understand why and when to use 3 different related features.',
-    url: 'https://docs.greatexpectations.io/docs/cloud/alerts/responses_overview',
+    url: 'https://web.archive.org/web/20260515175424/https://docs.greatexpectations.io/docs/cloud/alerts/responses_overview/',
+  },
+  {
+    title: 'Run Validations',
+    subtitle: 'Great Expectations',
+    description:
+      'Longstanding docs gaps Kristen filled with new API workflows and a wayfinding table.',
+    url: 'https://web.archive.org/web/20260604145105/https://docs.greatexpectations.io/docs/cloud/validations/run_validations/',
+  },
+  {
+    title: 'Data Health',
+    subtitle: 'Great Expectations',
+    description:
+      'Docs for a feature release where Kristen worked on UI copy to ensure chart names, labels, and definitions were accurate and clear.',
+    url: 'https://web.archive.org/web/20260604145105/https://docs.greatexpectations.io/docs/cloud/validations/run_validations/',
   },
   {
     title: 'Production launch checklist',
     subtitle: "Netlify",
     description:
-      'Actionable best practices Kristen wrote to boost feature discoverability and adoption',
-    url: 'https://docs.netlify.com/resources/checklists/production-checklist/',
+      'Actionable best practices Kristen wrote to boost feature discoverability and adoption.',
+    url: 'https://web.archive.org/web/20241105062828/https://docs.netlify.com/platform/launch-checklist/',
   },
   {
-    title: 'GX in your data pipeline',
-    subtitle: 'Great Expectations',
+    title: 'Build Functions',
+    subtitle: "Netlify",
     description:
-      'Diagrams created by Kristen on 3 child pages to support content written by Product and Developer Relations',
-    url: 'https://docs.greatexpectations.io/docs/reference/learn/gx_in_your_data_pipeline/gx_in_your_data_pipeline_lp',
+      'Procedural content Kristen refactored for readability and maintainability using a new language switcher component, which Kristen worked with Engineering and Design to create.',
+    url: 'https://web.archive.org/web/20230227021218/https://docs.netlify.com/functions/build/?fn-language=ts',
   },
 ]
 
