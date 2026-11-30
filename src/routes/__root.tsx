@@ -13,12 +13,12 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Content Marketing Manager — LiveKit Application',
+        title: 'Content Engineer, Developer Documentation — LiveKit Application',
       },
       {
         name: 'description',
         content:
-          'Application for Content Marketing Manager at LiveKit. Writing samples and live voice agent demo.',
+          'Application for Content Engineer at LiveKit. Writing samples and live voice agent demo.',
       },
     ],
     links: [
